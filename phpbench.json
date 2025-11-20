@@ -1,0 +1,11 @@
+{
+    "$schema":"./vendor/phpbench/phpbench/phpbench.schema.json",
+    "runner.bootstrap": "vendor/autoload.php",
+    "runner.path": "Tests/Benchmark",
+    "runner.php_binary": "/home/soyuka/projects/qrcode-go/bin/php-wrapper",
+    "report.generators": {
+        "default": {
+            "extends": "aggregate"
+        }
+    }
+}

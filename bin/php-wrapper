@@ -1,0 +1,8 @@
+#!/bin/sh
+# Wrapper to force FrankenPHP to run in CLI mode
+# PHPBench passes args like: -d... -d... /tmp/script.php
+# FrankenPHP in this context seems to treat -d as a file if passed this way.
+# We grab the LAST argument, which is the script file.
+
+for last; do true; done
+exec ./frankenphp php-cli "$last"
